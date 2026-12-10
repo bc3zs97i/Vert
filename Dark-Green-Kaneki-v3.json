@@ -1,4 +1,3 @@
-
 {
   "name": "Dark Green Kaneki",
   "description": "Black theme with green text and icons only.",
@@ -47,11 +46,11 @@
     "SCROLLBAR_AUTO_TRACK": ["#000000", "#000000", "#000000"]
   },
   "rawColors": {
-    "PRIMARY_100": "#FFFFFF",
-    "PRIMARY_200": "#FFFFFF",
-    "PRIMARY_300": "#FFFFFF",
-    "PRIMARY_400": "#FFFFFF",
-    "PRIMARY_500": "#FFFFFF",
+    "PRIMARY_100": "#39FF14",
+    "PRIMARY_200": "#39FF14",
+    "PRIMARY_300": "#39FF14",
+    "PRIMARY_400": "#39FF14",
+    "PRIMARY_500": "#39FF14",
     "PRIMARY_600": "#000000",
     "PRIMARY_700": "#000000",
     "PRIMARY_800": "#000000",
