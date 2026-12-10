@@ -1,7 +1,7 @@
 
 {
   "name": "Dark Green Kaneki",
-  "description": "Interface noire avec textes et détails verts et fond Kaneki visible.",
+  "description": "Black theme with neon green text, icons and details.",
   "authors": [
     {
       "name": "Maxence"
@@ -34,6 +34,7 @@
     "MODAL_FOOTER_BACKGROUND": ["#000000"],
     "POPOVER_BACKGROUND": ["#000000"],
     "TOOLTIP_BACKGROUND": ["#000000"],
+
     "BACKGROUND_MODIFIER_HOVER": ["#00000000"],
     "BACKGROUND_MODIFIER_ACTIVE": ["#00000000"],
     "BACKGROUND_MODIFIER_SELECTED": ["#00000000"],
@@ -43,6 +44,7 @@
     "BACKGROUND_MENTIONED_HOVER": ["#00000000"],
     "MENTION_BACKGROUND": ["#00000000"],
     "MENTION_FOREGROUND": ["#39FF14"],
+
     "TEXT_NORMAL": ["#39FF14"],
     "TEXT_PRIMARY": ["#39FF14"],
     "TEXT_DEFAULT": ["#39FF14"],
@@ -57,10 +59,12 @@
     "TEXT_POSITIVE": ["#39FF14"],
     "TEXT_WARNING": ["#39FF14"],
     "TEXT_DANGER": ["#39FF14"],
+
     "INTERACTIVE_NORMAL": ["#39FF14"],
     "INTERACTIVE_HOVER": ["#39FF14"],
     "INTERACTIVE_ACTIVE": ["#39FF14"],
     "INTERACTIVE_MUTED": ["#39FF14"],
+
     "ICON_PRIMARY": ["#39FF14"],
     "ICON_SECONDARY": ["#39FF14"],
     "ICON_TERTIARY": ["#39FF14"],
@@ -68,14 +72,16 @@
     "CHANNELS_DEFAULT": ["#39FF14"],
     "CHANNEL_ICON": ["#39FF14"],
     "CHANNEL_TEXT_AREA_PLACEHOLDER": ["#39FF14"],
+
     "INPUT_BACKGROUND": ["#000000"],
     "INPUT_PLACEHOLDER_TEXT": ["#39FF14"],
     "REDESIGN_CHAT_INPUT_BACKGROUND": ["#000000"],
     "REDESIGN_CHAT_INPUT_PLACEHOLDER_TEXT": ["#39FF14"],
     "REDESIGN_TEXT_INPUT_BG": ["#000000"],
-    "REDESIGN_TEXT_INPUT_BORDER": ["#000000"],
+    "REDESIGN_TEXT_INPUT_BORDER": ["#39FF14"],
     "REDESIGN_TEXT_INPUT_BORDER_HOVER": ["#39FF14"],
     "REDESIGN_TEXT_INPUT_BORDER_ACTIVE": ["#39FF14"],
+
     "REDESIGN_BUTTON_PRIMARY_BACKGROUND": ["#000000"],
     "REDESIGN_BUTTON_PRIMARY_PRESSED_BACKGROUND": ["#000000"],
     "REDESIGN_BUTTON_PRIMARY_TEXT": ["#39FF14"],
@@ -89,15 +95,18 @@
     "BUTTON_DANGER_BACKGROUND": ["#000000"],
     "BUTTON_DANGER_BACKGROUND_ACTIVE": ["#000000"],
     "BUTTON_DANGER_TEXT": ["#39FF14"],
-    "BORDER_FAINT": ["#000000"],
-    "BORDER_SUBTLE": ["#00FF4126"],
+
+    "BORDER_FAINT": ["#00FF4126"],
+    "BORDER_SUBTLE": ["#00FF4166"],
     "BORDER_STRONG": ["#39FF14"],
     "BORDER_MUTED": ["#00FF4126"],
+
     "STATUS_ONLINE": ["#39FF14"],
     "STATUS_IDLE": ["#00CC33"],
     "STATUS_DND": ["#009926"],
     "STATUS_OFFLINE": ["#24552B"],
     "STATUS_STREAMING": ["#00FF41"],
+
     "SCROLLBAR_THIN_THUMB": ["#00CC33"],
     "SCROLLBAR_THIN_TRACK": ["#00000000"],
     "SCROLLBAR_AUTO_THUMB": ["#00CC33"],
@@ -105,7 +114,7 @@
   },
   "rawColors": {
     "BLACK": "#000000",
-    "WHITE": "#FFFFFF",
+    "WHITE": "#39FF14",
     "PRIMARY_100": "#000000",
     "PRIMARY_200": "#000000",
     "PRIMARY_300": "#000000",
@@ -125,11 +134,11 @@
     "BRAND_NEW_500": "#000000",
     "BRAND_NEW_700": "#000000",
     "BRAND_NEW_900": "#000000",
-    "PURPLE_500": "#000000",
-    "GREEN_500": "#000000",
-    "RED_500": "#000000",
-    "YELLOW_500": "#000000",
-    "BLUE_500": "#000000"
+    "PURPLE_500": "#39FF14",
+    "GREEN_500": "#39FF14",
+    "RED_500": "#39FF14",
+    "YELLOW_500": "#39FF14",
+    "BLUE_500": "#39FF14"
   },
   "background": {
     "url": "https://raw.githubusercontent.com/bc3zs97i/Vert/main/image_convertie-1.png",
