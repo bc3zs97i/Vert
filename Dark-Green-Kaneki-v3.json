@@ -1,0 +1,195 @@
+{
+  "name": "Dark Green Kaneki",
+  "description": "Dark Green Kaneki - Deep Black, Neon Green & Monochrome",
+  "authors": [
+    {
+      "name": "Maxence"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#22FF66",
+      "#0B4D20",
+      "#22FF66"
+    ],
+    "HEADER_SECONDARY": [
+      "#7DFF9E",
+      "#166B31",
+      "#7DFF9E"
+    ],
+    "TEXT_NORMAL": [
+      "#39FF7A",
+      "#0B4D20",
+      "#39FF7A"
+    ],
+    "TEXT_MUTED": [
+      "#59996C",
+      "#3E7A50",
+      "#59996C"
+    ],
+    "TEXT_LINK": [
+      "#00E65C",
+      "#138038",
+      "#00E65C"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#47E67A",
+      "#166B31",
+      "#47E67A"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#8CFFAE",
+      "#138038",
+      "#8CFFAE"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#B8FFCC",
+      "#073616",
+      "#B8FFCC"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#386145",
+      "#7AA887",
+      "#386145"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#050706",
+      "#EEFAF1",
+      "#020302"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#090D0B",
+      "#E1F5E7",
+      "#090D0B"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#0E1411",
+      "#D4EEDD",
+      "#0E1411"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#020302",
+      "#C8E8D3",
+      "#020302"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#13662E",
+      "#8AE0A6",
+      "#13662E"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#0C120F",
+      "#FFFFFF",
+      "#090D0B"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#050706",
+      "#EEFAF1",
+      "#020302"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#090D0B",
+      "#E1F5E7",
+      "#090D0B"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#0C120F",
+      "#E1F5E7",
+      "#090D0B"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#22FF661A",
+      "#0B4D201A",
+      "#22FF661A"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#22FF661A",
+      "#0B4D201A",
+      "#22FF661A"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#22FF6633",
+      "#0B4D2033",
+      "#22FF6633"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#22FF664D",
+      "#0B4D2033",
+      "#22FF664D"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#13662E33",
+      "#0B4D2033",
+      "#13662E33"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#47E67A",
+      "#166B31",
+      "#47E67A"
+    ],
+    "CHANNEL_ICON": [
+      "#6BFF99",
+      "#138038",
+      "#6BFF99"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#0C120F",
+      "#D4EEDD",
+      "#0C120F"
+    ],
+    "CHAT_BACKGROUND": [
+      "#050706",
+      "#EEFAF1",
+      "#020302"
+    ],
+    "KEYBOARD": [
+      "#0C120F",
+      "#E1F5E7",
+      "#0C120F"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#1B8A3F",
+      "#7AA887",
+      "#1B8A3F"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "transparent",
+      "transparent",
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#1B8A3F",
+      "#7AA887",
+      "#1B8A3F"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#050706",
+      "#EEFAF1",
+      "#020302"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#B8FFCC",
+    "PRIMARY_200": "#7DFF9E",
+    "PRIMARY_300": "#47E67A",
+    "PRIMARY_400": "#39FF7A",
+    "PRIMARY_500": "#59996C",
+    "PRIMARY_600": "#386145",
+    "PRIMARY_700": "#13662E",
+    "PRIMARY_800": "#0E1411",
+    "PRIMARY_900": "#020302",
+    "BRAND_260": "#8CFFAE",
+    "BRAND_360": "#22FF66",
+    "BRAND_500": "#00E65C",
+    "BRAND_560": "#13662E",
+    "GREEN_360": "#22FF66",
+    "RED_400": "#ED648B",
+    "YELLOW_300": "#E9B66F"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/bc3zs97i/Th-me-sombre/main/3849.jpg",
+    "blur": 0,
+    "alpha": 0.9
+  }
+}
